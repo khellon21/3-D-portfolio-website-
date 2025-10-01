@@ -1,0 +1,49 @@
+Purpose & Content
+
+Main Goal: The primary purpose of this website is to serve as an interactive personal portfolio to showcase my software development projects and skills to potential employers and clients. It should be memorable and demonstrate my creativity and technical ability.
+
+Key Content:
+
+Home/Landing: A central 3D scene that acts as the main navigation hub.
+
+About Me: A brief bio, my philosophy on development, and a professional photo.
+
+Projects: A gallery of 3-4 of my best projects. Each project will have a description, the technologies used, and a link to the live site or code repository.
+
+Skills: An interactive visualization of my technical skills (e.g., programming languages, frameworks, tools).
+
+Contact: A simple way to get in touch, linking to my email, LinkedIn, and GitHub.
+
+3D Design & Feel
+
+Aesthetic: I'm imagining a "digital desk" or "workbench" aesthetic. It should feel clean, modern, and slightly futuristic but also tangible. The color palette would be based on dark blues and grays, with glowing neon accents (like cyan or magenta) for interactive elements.
+
+3D Models/Environment: The main scene will be a stylized 3D desk floating in a calm, dark space. On the desk will be several interactive 3D models:
+
+A vintage computer monitor for the "Projects" section.
+
+A stack of books or a journal for the "About Me" section.
+
+A collection of floating, glowing cubes or icons for the "Skills" section.
+
+An old-fashioned rotary phone for the "Contact" page.
+
+Interactivity
+
+User Interaction: Users will primarily interact by using their mouse to orbit around the central desk scene. Clicking on one of the 3D models on the desk will zoom the camera in on that object and smoothly transition to display its corresponding content section (e.g., project details appear on the 3D computer screen).
+
+Animations & Scrolling:
+
+On-scroll animation: As the user scrolls down the page, the camera should automatically and smoothly move from one 3D object to the next in a predefined path.
+
+Hover Effects: When the user hovers their mouse over an interactive 3D model, it should glow, levitate slightly, or have a subtle animation to indicate it's clickable.
+
+Loading Animation: A simple animation of the desk scene assembling itself when the site first loads.
+
+Inspiration
+
+Bruno Simon's Portfolio (https://www.google.com/search?q=brunomon.com): I love how playful and interactive this site is. The idea of navigating a physical space (driving a car) to explore a portfolio is brilliant. I want to capture that sense of exploration, but in a more contained, single-scene environment.
+
+Apple's Mac Pro Page: I admire the clean, high-fidelity 3D models and the incredibly smooth scroll-based animations they use to reveal the product. This is my inspiration for the quality and polish of the transitions between sections.
+
+The Cool Club Website: This site does a great job of focusing on a central 3D object that the user can manipulate. I like how simple and intuitive it is, which is how I want the interaction with my "digital desk" to feel.
